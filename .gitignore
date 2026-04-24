@@ -1,0 +1,21 @@
+# Data files
+data/raw/
+data/processed/
+*.csv
+*.parquet
+*.feather
+
+# Credentials & secrets
+.env
+*.json.key
+credentials/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+*.egg-info/
+
+# macOS
+.DS_Store
